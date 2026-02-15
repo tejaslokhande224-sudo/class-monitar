@@ -1,0 +1,7 @@
+{
+  "name": "Class Monitor",
+  "description": "A comprehensive production-ready institute management system featuring four distinct role-based panels for Super Admins, Institute Owners, Teachers, and Parents.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
